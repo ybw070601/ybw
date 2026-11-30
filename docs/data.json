@@ -1,65 +1,65 @@
 [
   {
+    "name": "张函瑞",
+    "id": "64761230",
+    "today_gift": 1414,
+    "today_users": 165,
+    "avg": 8.57,
+    "total_gift": 31206388,
+    "status": "成功"
+  },
+  {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 5503,
-    "today_users": 544,
-    "avg": 10.12,
-    "total_gift": 57101622,
+    "today_gift": 5971,
+    "today_users": 578,
+    "avg": 10.33,
+    "total_gift": 57102090,
     "status": "成功"
   },
   {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 2148,
-    "today_users": 229,
-    "avg": 9.38,
-    "total_gift": 19052754,
-    "status": "成功"
-  },
-  {
-    "name": "张函瑞",
-    "id": "64761230",
-    "today_gift": 1388,
-    "today_users": 160,
-    "avg": 8.68,
-    "total_gift": 31206362,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 4301,
-    "today_users": 279,
-    "avg": 15.42,
-    "total_gift": 23864294,
+    "today_gift": 2188,
+    "today_users": 241,
+    "avg": 9.08,
+    "total_gift": 19052794,
     "status": "成功"
   },
   {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 2206,
-    "today_users": 153,
-    "avg": 14.42,
-    "total_gift": 21102737,
+    "today_gift": 2286,
+    "today_users": 162,
+    "avg": 14.11,
+    "total_gift": 21102817,
+    "status": "成功"
+  },
+  {
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 4536,
+    "today_users": 290,
+    "avg": 15.64,
+    "total_gift": 23864529,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 1313,
-    "today_users": 195,
-    "avg": 6.73,
-    "total_gift": 25294626,
+    "today_gift": 1555,
+    "today_users": 211,
+    "avg": 7.37,
+    "total_gift": 25294868,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 4402,
-    "today_users": 359,
-    "avg": 12.26,
-    "total_gift": 36510702,
+    "today_gift": 4602,
+    "today_users": 368,
+    "avg": 12.51,
+    "total_gift": 36510902,
     "status": "成功"
   }
 ]
