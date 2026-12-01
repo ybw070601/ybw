@@ -1,65 +1,65 @@
 [
   {
-    "name": "张函瑞",
-    "id": "64761230",
-    "today_gift": 517,
-    "today_users": 108,
-    "avg": 4.79,
-    "total_gift": 31214870,
-    "status": "成功"
-  },
-  {
-    "name": "左奇函",
-    "id": "60705549",
-    "today_gift": 1629,
-    "today_users": 163,
-    "avg": 9.99,
-    "total_gift": 19067249,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 1872,
-    "today_users": 173,
-    "avg": 10.82,
-    "total_gift": 23884128,
-    "status": "成功"
-  },
-  {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 869,
-    "today_users": 112,
-    "avg": 7.76,
-    "total_gift": 21114060,
+    "today_gift": 888,
+    "today_users": 116,
+    "avg": 7.66,
+    "total_gift": 21114079,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 4350,
-    "today_users": 358,
-    "avg": 12.15,
-    "total_gift": 57143323,
+    "today_gift": 4442,
+    "today_users": 363,
+    "avg": 12.24,
+    "total_gift": 57143415,
     "status": "成功"
   },
   {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 2488,
-    "today_users": 238,
-    "avg": 10.45,
-    "total_gift": 36541671,
+    "name": "左奇函",
+    "id": "60705549",
+    "today_gift": 1646,
+    "today_users": 169,
+    "avg": 9.74,
+    "total_gift": 19067266,
+    "status": "成功"
+  },
+  {
+    "name": "张函瑞",
+    "id": "64761230",
+    "today_gift": 526,
+    "today_users": 115,
+    "avg": 4.57,
+    "total_gift": 31214879,
+    "status": "成功"
+  },
+  {
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 1893,
+    "today_users": 179,
+    "avg": 10.58,
+    "total_gift": 23884149,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 1150,
-    "today_users": 134,
-    "avg": 8.58,
-    "total_gift": 25306781,
+    "today_gift": 1159,
+    "today_users": 138,
+    "avg": 8.4,
+    "total_gift": 25306790,
+    "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 2576,
+    "today_users": 251,
+    "avg": 10.26,
+    "total_gift": 36541759,
     "status": "成功"
   }
 ]
