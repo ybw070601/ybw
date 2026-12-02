@@ -1,65 +1,65 @@
 [
   {
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 14325,
+    "today_users": 678,
+    "avg": 21.13,
+    "total_gift": 23896581,
+    "status": "成功"
+  },
+  {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 7746,
-    "today_users": 498,
-    "avg": 15.55,
-    "total_gift": 19073366,
+    "today_gift": 7905,
+    "today_users": 503,
+    "avg": 15.72,
+    "total_gift": 19073525,
     "status": "成功"
   },
   {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 4445,
-    "today_users": 520,
-    "avg": 8.55,
-    "total_gift": 31218798,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 14161,
-    "today_users": 673,
-    "avg": 21.04,
-    "total_gift": 23896417,
+    "today_gift": 4458,
+    "today_users": 526,
+    "avg": 8.48,
+    "total_gift": 31218811,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 23223,
-    "today_users": 1656,
-    "avg": 14.02,
-    "total_gift": 57162196,
+    "today_gift": 23611,
+    "today_users": 1677,
+    "avg": 14.08,
+    "total_gift": 57162584,
     "status": "成功"
   },
   {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 6013,
-    "today_users": 430,
-    "avg": 13.98,
-    "total_gift": 21119204,
-    "status": "成功"
-  },
-  {
-    "name": "陈浚铭",
-    "id": "64762675",
-    "today_gift": 6417,
-    "today_users": 501,
-    "avg": 12.81,
-    "total_gift": 25312048,
+    "today_gift": 6179,
+    "today_users": 436,
+    "avg": 14.17,
+    "total_gift": 21119370,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 14427,
-    "today_users": 982,
-    "avg": 14.69,
-    "total_gift": 36553610,
+    "today_gift": 14662,
+    "today_users": 991,
+    "avg": 14.8,
+    "total_gift": 36553845,
+    "status": "成功"
+  },
+  {
+    "name": "陈浚铭",
+    "id": "64762675",
+    "today_gift": 6435,
+    "today_users": 507,
+    "avg": 12.69,
+    "total_gift": 25312066,
     "status": "成功"
   }
 ]
