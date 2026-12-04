@@ -1,65 +1,65 @@
 [
   {
-    "name": "左奇函",
-    "id": "60705549",
-    "today_gift": 9904,
-    "today_users": 487,
-    "avg": 20.34,
-    "total_gift": 19106643,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 10908,
-    "today_users": 660,
-    "avg": 16.53,
-    "total_gift": 23940430,
-    "status": "成功"
-  },
-  {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 5091,
-    "today_users": 397,
-    "avg": 12.82,
-    "total_gift": 21141257,
+    "today_gift": 5167,
+    "today_users": 400,
+    "avg": 12.92,
+    "total_gift": 21141333,
     "status": "成功"
   },
   {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 5019,
-    "today_users": 491,
-    "avg": 10.22,
-    "total_gift": 31246658,
+    "today_gift": 5026,
+    "today_users": 494,
+    "avg": 10.17,
+    "total_gift": 31246665,
+    "status": "成功"
+  },
+  {
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 11004,
+    "today_users": 662,
+    "avg": 16.62,
+    "total_gift": 23940526,
+    "status": "成功"
+  },
+  {
+    "name": "左奇函",
+    "id": "60705549",
+    "today_gift": 9923,
+    "today_users": 490,
+    "avg": 20.25,
+    "total_gift": 19106662,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 20388,
-    "today_users": 1457,
-    "avg": 13.99,
-    "total_gift": 57248596,
+    "today_gift": 20417,
+    "today_users": 1464,
+    "avg": 13.95,
+    "total_gift": 57248625,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 15109,
-    "today_users": 899,
-    "avg": 16.81,
-    "total_gift": 36623461,
+    "today_gift": 15191,
+    "today_users": 905,
+    "avg": 16.79,
+    "total_gift": 36623543,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 5029,
-    "today_users": 509,
-    "avg": 9.88,
-    "total_gift": 25333591,
+    "today_gift": 5051,
+    "today_users": 513,
+    "avg": 9.85,
+    "total_gift": 25333613,
     "status": "成功"
   }
 ]
