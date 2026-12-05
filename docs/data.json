@@ -11,28 +11,19 @@
   {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 1647,
-    "today_users": 130,
-    "avg": 12.67,
-    "total_gift": 21160536,
+    "today_gift": 1648,
+    "today_users": 131,
+    "avg": 12.58,
+    "total_gift": 21160537,
     "status": "成功"
   },
   {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 1309,
-    "today_users": 114,
-    "avg": 11.48,
-    "total_gift": 31264113,
-    "status": "成功"
-  },
-  {
-    "name": "王橹杰",
-    "id": "64787018",
-    "today_gift": 5227,
-    "today_users": 380,
-    "avg": 13.76,
-    "total_gift": 57315371,
+    "today_gift": 1311,
+    "today_users": 116,
+    "avg": 11.3,
+    "total_gift": 31264115,
     "status": "成功"
   },
   {
@@ -45,21 +36,30 @@
     "status": "成功"
   },
   {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 2283,
-    "today_users": 259,
-    "avg": 8.81,
-    "total_gift": 36671015,
+    "name": "王橹杰",
+    "id": "64787018",
+    "today_gift": 5240,
+    "today_users": 384,
+    "avg": 13.65,
+    "total_gift": 57315384,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 1240,
-    "today_users": 146,
-    "avg": 8.49,
-    "total_gift": 25352875,
+    "today_gift": 1244,
+    "today_users": 149,
+    "avg": 8.35,
+    "total_gift": 25352879,
+    "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 2287,
+    "today_users": 261,
+    "avg": 8.76,
+    "total_gift": 36671019,
     "status": "成功"
   }
 ]
