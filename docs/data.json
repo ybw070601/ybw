@@ -1,65 +1,65 @@
 [
   {
-    "name": "张桂源",
-    "id": "64767448",
-    "today_gift": 2832,
-    "today_users": 264,
-    "avg": 10.73,
-    "total_gift": 21186126,
-    "status": "成功"
-  },
-  {
     "name": "陈奕恒",
     "id": "64786973",
-    "today_gift": 7603,
-    "today_users": 457,
-    "avg": 16.64,
-    "total_gift": 24027697,
-    "status": "成功"
-  },
-  {
-    "name": "张函瑞",
-    "id": "64761230",
-    "today_gift": 1990,
-    "today_users": 280,
-    "avg": 7.11,
-    "total_gift": 31283772,
+    "today_gift": 7707,
+    "today_users": 465,
+    "avg": 16.57,
+    "total_gift": 24027801,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 10268,
-    "today_users": 935,
-    "avg": 10.98,
-    "total_gift": 57404829,
+    "today_gift": 10479,
+    "today_users": 951,
+    "avg": 11.02,
+    "total_gift": 57405040,
+    "status": "成功"
+  },
+  {
+    "name": "张桂源",
+    "id": "64767448",
+    "today_gift": 2864,
+    "today_users": 271,
+    "avg": 10.57,
+    "total_gift": 21186158,
     "status": "成功"
   },
   {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 4013,
-    "today_users": 335,
-    "avg": 11.98,
-    "total_gift": 19169446,
+    "today_gift": 4182,
+    "today_users": 343,
+    "avg": 12.19,
+    "total_gift": 19169615,
+    "status": "成功"
+  },
+  {
+    "name": "张函瑞",
+    "id": "64761230",
+    "today_gift": 2000,
+    "today_users": 284,
+    "avg": 7.04,
+    "total_gift": 31283782,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 7709,
-    "today_users": 619,
-    "avg": 12.45,
-    "total_gift": 36740054,
+    "today_gift": 7933,
+    "today_users": 625,
+    "avg": 12.69,
+    "total_gift": 36740278,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 2954,
-    "today_users": 312,
-    "avg": 9.47,
-    "total_gift": 25376990,
+    "today_gift": 2994,
+    "today_users": 314,
+    "avg": 9.54,
+    "total_gift": 25377030,
     "status": "成功"
   }
 ]
