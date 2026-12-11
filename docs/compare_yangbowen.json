@@ -1,18 +1,18 @@
 {
-  "update_time": "2026-12-11 16:00:52",
+  "update_time": "2026-12-11 16:10:46",
   "today": {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 11939,
-    "today_users": 778,
-    "avg": 15.35,
-    "total_gift": 36839841,
-    "status": "成功"
+    "today_gift": 0,
+    "today_users": 0,
+    "avg": 0,
+    "total_gift": 36839997,
+    "status": "异常: HTTPSConnectionPool(host='figure.baidu.com', port=443): Read timed out. (read timeout=10)"
   },
   "yesterday": {
-    "timestamp": "2026-12-10 16:00:51",
-    "today_gift": 11855,
-    "today_users": 768,
-    "avg": 15.44
+    "timestamp": "2026-12-10 16:10:40",
+    "today_gift": 11897,
+    "today_users": 777,
+    "avg": 15.31
   }
 }

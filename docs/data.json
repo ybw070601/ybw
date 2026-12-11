@@ -2,64 +2,64 @@
   {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 6223,
-    "today_users": 404,
-    "avg": 15.4,
-    "total_gift": 19217425,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 8054,
-    "today_users": 547,
-    "avg": 14.72,
-    "total_gift": 24092320,
-    "status": "成功"
-  },
-  {
-    "name": "张桂源",
-    "id": "64767448",
-    "today_gift": 3357,
-    "today_users": 356,
-    "avg": 9.43,
-    "total_gift": 21220187,
+    "today_gift": 6378,
+    "today_users": 407,
+    "avg": 15.67,
+    "total_gift": 19217580,
     "status": "成功"
   },
   {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 4346,
-    "today_users": 396,
-    "avg": 10.97,
-    "total_gift": 31314916,
+    "today_gift": 4357,
+    "today_users": 402,
+    "avg": 10.84,
+    "total_gift": 31314927,
+    "status": "成功"
+  },
+  {
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 8073,
+    "today_users": 550,
+    "avg": 14.68,
+    "total_gift": 24092339,
+    "status": "成功"
+  },
+  {
+    "name": "张桂源",
+    "id": "64767448",
+    "today_gift": 3440,
+    "today_users": 362,
+    "avg": 9.5,
+    "total_gift": 21220270,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 18940,
-    "today_users": 1196,
-    "avg": 15.84,
-    "total_gift": 57529874,
-    "status": "成功"
-  },
-  {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 11939,
-    "today_users": 778,
-    "avg": 15.35,
-    "total_gift": 36839841,
+    "today_gift": 19189,
+    "today_users": 1208,
+    "avg": 15.88,
+    "total_gift": 57530123,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 4157,
-    "today_users": 413,
-    "avg": 10.07,
-    "total_gift": 25412929,
+    "today_gift": 4169,
+    "today_users": 415,
+    "avg": 10.05,
+    "total_gift": 25412941,
     "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 0,
+    "today_users": 0,
+    "avg": 0,
+    "total_gift": 36839997,
+    "status": "异常: HTTPSConnectionPool(host='figure.baidu.com', port=443): Read timed out. (read timeout=10)"
   }
 ]
