@@ -1,65 +1,65 @@
 [
   {
+    "name": "张函瑞",
+    "id": "64761230",
+    "today_gift": 2890,
+    "today_users": 324,
+    "avg": 8.92,
+    "total_gift": 31329687,
+    "status": "成功"
+  },
+  {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 3824,
-    "today_users": 315,
-    "avg": 12.14,
-    "total_gift": 21241163,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 8117,
-    "today_users": 531,
-    "avg": 15.29,
-    "total_gift": 24136815,
-    "status": "成功"
-  },
-  {
-    "name": "王橹杰",
-    "id": "64787018",
-    "today_gift": 11613,
-    "today_users": 1028,
-    "avg": 11.3,
-    "total_gift": 57594881,
+    "today_gift": 3912,
+    "today_users": 321,
+    "avg": 12.19,
+    "total_gift": 21241251,
     "status": "成功"
   },
   {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 3970,
-    "today_users": 425,
-    "avg": 9.34,
-    "total_gift": 19246987,
+    "today_gift": 4179,
+    "today_users": 431,
+    "avg": 9.7,
+    "total_gift": 19247196,
     "status": "成功"
   },
   {
-    "name": "张函瑞",
-    "id": "64761230",
-    "today_gift": 2808,
-    "today_users": 316,
-    "avg": 8.89,
-    "total_gift": 31329605,
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 8165,
+    "today_users": 544,
+    "avg": 15.01,
+    "total_gift": 24136863,
+    "status": "成功"
+  },
+  {
+    "name": "王橹杰",
+    "id": "64787018",
+    "today_gift": 11694,
+    "today_users": 1043,
+    "avg": 11.21,
+    "total_gift": 57594962,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 3654,
-    "today_users": 376,
-    "avg": 9.72,
-    "total_gift": 25432301,
+    "today_gift": 3750,
+    "today_users": 382,
+    "avg": 9.82,
+    "total_gift": 25432397,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 5971,
-    "today_users": 641,
-    "avg": 9.32,
-    "total_gift": 36891949,
+    "today_gift": 6421,
+    "today_users": 655,
+    "avg": 9.8,
+    "total_gift": 36892399,
     "status": "成功"
   }
 ]
