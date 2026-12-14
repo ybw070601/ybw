@@ -1,65 +1,65 @@
 [
   {
-    "name": "张桂源",
-    "id": "64767448",
-    "today_gift": 3871,
-    "today_users": 251,
-    "avg": 15.42,
-    "total_gift": 21252169,
-    "status": "成功"
-  },
-  {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 1517,
-    "today_users": 264,
-    "avg": 5.75,
-    "total_gift": 31336489,
+    "today_gift": 1611,
+    "today_users": 268,
+    "avg": 6.01,
+    "total_gift": 31336583,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 8816,
-    "today_users": 823,
-    "avg": 10.71,
-    "total_gift": 57628207,
+    "today_gift": 8857,
+    "today_users": 837,
+    "avg": 10.58,
+    "total_gift": 57628247,
     "status": "成功"
   },
   {
-    "name": "左奇函",
-    "id": "60705549",
-    "today_gift": 4853,
-    "today_users": 315,
-    "avg": 15.41,
-    "total_gift": 19262718,
+    "name": "张桂源",
+    "id": "64767448",
+    "today_gift": 3947,
+    "today_users": 256,
+    "avg": 15.42,
+    "total_gift": 21252245,
     "status": "成功"
   },
   {
     "name": "陈奕恒",
     "id": "64786973",
-    "today_gift": 6312,
-    "today_users": 409,
-    "avg": 15.43,
-    "total_gift": 24155920,
+    "today_gift": 6341,
+    "today_users": 412,
+    "avg": 15.39,
+    "total_gift": 24155949,
     "status": "成功"
   },
   {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 6185,
-    "today_users": 577,
-    "avg": 10.72,
-    "total_gift": 36919873,
+    "name": "左奇函",
+    "id": "60705549",
+    "today_gift": 4878,
+    "today_users": 320,
+    "avg": 15.24,
+    "total_gift": 19262743,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 2674,
-    "today_users": 295,
-    "avg": 9.06,
-    "total_gift": 25442236,
+    "today_gift": 2982,
+    "today_users": 304,
+    "avg": 9.81,
+    "total_gift": 25442544,
+    "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 6359,
+    "today_users": 584,
+    "avg": 10.89,
+    "total_gift": 36920047,
     "status": "成功"
   }
 ]
