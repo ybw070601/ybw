@@ -1,65 +1,65 @@
 [
   {
-    "name": "左奇函",
-    "id": "60705549",
-    "today_gift": 31,
-    "today_users": 14,
-    "avg": 2.21,
-    "total_gift": 19273483,
-    "status": "成功"
-  },
-  {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 28,
-    "today_users": 18,
-    "avg": 1.56,
-    "total_gift": 21260498,
-    "status": "成功"
-  },
-  {
-    "name": "张函瑞",
-    "id": "64761230",
-    "today_gift": 29,
-    "today_users": 18,
-    "avg": 1.61,
-    "total_gift": 31343501,
+    "today_gift": 234,
+    "today_users": 54,
+    "avg": 4.33,
+    "total_gift": 21260704,
     "status": "成功"
   },
   {
     "name": "陈奕恒",
     "id": "64786973",
-    "today_gift": 29,
-    "today_users": 12,
-    "avg": 2.42,
-    "total_gift": 24171172,
+    "today_gift": 420,
+    "today_users": 63,
+    "avg": 6.67,
+    "total_gift": 24171563,
+    "status": "成功"
+  },
+  {
+    "name": "张函瑞",
+    "id": "64761230",
+    "today_gift": 165,
+    "today_users": 45,
+    "avg": 3.67,
+    "total_gift": 31343637,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 95,
-    "today_users": 43,
-    "avg": 2.21,
-    "total_gift": 57653410,
+    "today_gift": 2389,
+    "today_users": 131,
+    "avg": 18.24,
+    "total_gift": 57655704,
     "status": "成功"
   },
   {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 225,
-    "today_users": 40,
-    "avg": 5.62,
-    "total_gift": 37009668,
+    "name": "左奇函",
+    "id": "60705549",
+    "today_gift": 158,
+    "today_users": 49,
+    "avg": 3.22,
+    "total_gift": 19273610,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 41,
-    "today_users": 14,
-    "avg": 2.93,
-    "total_gift": 25450068,
+    "today_gift": 341,
+    "today_users": 50,
+    "avg": 6.82,
+    "total_gift": 25450368,
+    "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 1546,
+    "today_users": 155,
+    "avg": 9.97,
+    "total_gift": 37010989,
     "status": "成功"
   }
 ]
