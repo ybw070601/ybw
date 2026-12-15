@@ -1,65 +1,65 @@
 [
   {
-    "name": "左奇函",
-    "id": "60705549",
-    "today_gift": 3747,
-    "today_users": 116,
-    "avg": 32.3,
-    "total_gift": 19291955,
-    "status": "成功"
-  },
-  {
-    "name": "张函瑞",
-    "id": "64761230",
-    "today_gift": 479,
-    "today_users": 63,
-    "avg": 7.6,
-    "total_gift": 31351259,
-    "status": "成功"
-  },
-  {
     "name": "陈奕恒",
     "id": "64786973",
-    "today_gift": 1061,
-    "today_users": 114,
-    "avg": 9.31,
-    "total_gift": 24191431,
+    "today_gift": 1063,
+    "today_users": 115,
+    "avg": 9.24,
+    "total_gift": 24191433,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 2154,
-    "today_users": 238,
-    "avg": 9.05,
-    "total_gift": 57691972,
+    "today_gift": 2172,
+    "today_users": 246,
+    "avg": 8.83,
+    "total_gift": 57691990,
     "status": "成功"
   },
   {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 543,
-    "today_users": 90,
+    "today_gift": 549,
+    "today_users": 91,
     "avg": 6.03,
-    "total_gift": 21271701,
+    "total_gift": 21271707,
+    "status": "成功"
+  },
+  {
+    "name": "左奇函",
+    "id": "60705549",
+    "today_gift": 3756,
+    "today_users": 117,
+    "avg": 32.1,
+    "total_gift": 19291964,
+    "status": "成功"
+  },
+  {
+    "name": "张函瑞",
+    "id": "64761230",
+    "today_gift": 483,
+    "today_users": 64,
+    "avg": 7.55,
+    "total_gift": 31351263,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 2841,
-    "today_users": 174,
-    "avg": 16.33,
-    "total_gift": 37092208,
+    "today_gift": 2950,
+    "today_users": 179,
+    "avg": 16.48,
+    "total_gift": 37092317,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 517,
-    "today_users": 105,
-    "avg": 4.92,
-    "total_gift": 25461662,
+    "today_gift": 520,
+    "today_users": 106,
+    "avg": 4.91,
+    "total_gift": 25461665,
     "status": "成功"
   }
 ]
