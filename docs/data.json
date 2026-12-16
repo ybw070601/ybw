@@ -1,65 +1,65 @@
 [
   {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 1573,
-    "today_users": 144,
-    "avg": 10.92,
-    "total_gift": 24209688,
-    "status": "成功"
-  },
-  {
-    "name": "王橹杰",
-    "id": "64787018",
-    "today_gift": 2313,
-    "today_users": 277,
-    "avg": 8.35,
-    "total_gift": 57725363,
-    "status": "成功"
-  },
-  {
-    "name": "张桂源",
-    "id": "64767448",
-    "today_gift": 706,
-    "today_users": 97,
-    "avg": 7.28,
-    "total_gift": 21282511,
-    "status": "成功"
-  },
-  {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 352,
+    "today_gift": 353,
     "today_users": 76,
-    "avg": 4.63,
-    "total_gift": 31360032,
+    "avg": 4.64,
+    "total_gift": 31360033,
     "status": "成功"
   },
   {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 1231,
+    "today_gift": 1234,
     "today_users": 142,
-    "avg": 8.67,
-    "total_gift": 19307812,
+    "avg": 8.69,
+    "total_gift": 19307815,
     "status": "成功"
   },
   {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 1959,
-    "today_users": 212,
-    "avg": 9.24,
-    "total_gift": 37136640,
+    "name": "张桂源",
+    "id": "64767448",
+    "today_gift": 709,
+    "today_users": 97,
+    "avg": 7.31,
+    "total_gift": 21282514,
+    "status": "成功"
+  },
+  {
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 1574,
+    "today_users": 144,
+    "avg": 10.93,
+    "total_gift": 24209689,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 684,
+    "today_gift": 685,
     "today_users": 105,
-    "avg": 6.51,
-    "total_gift": 25471729,
+    "avg": 6.52,
+    "total_gift": 25471730,
+    "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 2034,
+    "today_users": 214,
+    "avg": 9.5,
+    "total_gift": 37136715,
+    "status": "成功"
+  },
+  {
+    "name": "王橹杰",
+    "id": "64787018",
+    "today_gift": 2326,
+    "today_users": 278,
+    "avg": 8.37,
+    "total_gift": 57725376,
     "status": "成功"
   }
 ]
