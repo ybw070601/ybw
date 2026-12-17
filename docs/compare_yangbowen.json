@@ -1,18 +1,18 @@
 {
-  "update_time": "2026-12-17 13:30:46",
+  "update_time": "2026-12-17 13:40:43",
   "today": {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 11614,
-    "today_users": 733,
-    "avg": 15.84,
-    "total_gift": 37146295,
+    "today_gift": 11764,
+    "today_users": 743,
+    "avg": 15.83,
+    "total_gift": 37146445,
     "status": "成功"
   },
   "yesterday": {
-    "timestamp": "2026-12-16 13:30:42",
-    "today_gift": 16605,
-    "today_users": 779,
-    "avg": 21.32
+    "timestamp": "2026-12-16 13:40:36",
+    "today_gift": 16789,
+    "today_users": 788,
+    "avg": 21.31
   }
 }
