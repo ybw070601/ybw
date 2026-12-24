@@ -1,65 +1,65 @@
 [
   {
-    "name": "王橹杰",
-    "id": "64787018",
-    "today_gift": 2363,
-    "today_users": 298,
-    "avg": 7.93,
-    "total_gift": 57979195,
+    "name": "左奇函",
+    "id": "60705549",
+    "today_gift": 1597,
+    "today_users": 179,
+    "avg": 8.92,
+    "total_gift": 19424008,
     "status": "成功"
   },
   {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 757,
-    "today_users": 119,
-    "avg": 6.36,
-    "total_gift": 21359915,
+    "today_gift": 839,
+    "today_users": 123,
+    "avg": 6.82,
+    "total_gift": 21359997,
     "status": "成功"
   },
   {
-    "name": "左奇函",
-    "id": "60705549",
-    "today_gift": 1478,
-    "today_users": 169,
-    "avg": 8.75,
-    "total_gift": 19423889,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 1614,
-    "today_users": 159,
-    "avg": 10.15,
-    "total_gift": 24362511,
+    "name": "王橹杰",
+    "id": "64787018",
+    "today_gift": 2394,
+    "today_users": 307,
+    "avg": 7.8,
+    "total_gift": 57979226,
     "status": "成功"
   },
   {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 503,
-    "today_users": 108,
-    "avg": 4.66,
-    "total_gift": 31424744,
+    "today_gift": 505,
+    "today_users": 109,
+    "avg": 4.63,
+    "total_gift": 31424746,
+    "status": "成功"
+  },
+  {
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 1650,
+    "today_users": 168,
+    "avg": 9.82,
+    "total_gift": 24362547,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 0,
-    "today_users": 0,
-    "avg": 0,
-    "total_gift": 37450346,
-    "status": "异常: HTTPSConnectionPool(host='figure.baidu.com', port=443): Read timed out. (read timeout=10)"
+    "today_gift": 2398,
+    "today_users": 238,
+    "avg": 10.08,
+    "total_gift": 37450373,
+    "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 0,
-    "today_users": 0,
-    "avg": 0,
-    "total_gift": 25554967,
-    "status": "异常: HTTPSConnectionPool(host='figure.baidu.com', port=443): Read timed out. (read timeout=10)"
+    "today_gift": 639,
+    "today_users": 131,
+    "avg": 4.88,
+    "total_gift": 25554984,
+    "status": "成功"
   }
 ]
