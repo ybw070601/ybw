@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-26 06:30:56",
+  "update_time": "2026-12-26 06:40:41",
   "today": {
     "name": "杨博文",
     "id": "64790097",
@@ -10,9 +10,9 @@
     "status": "成功"
   },
   "yesterday": {
-    "timestamp": "2026-12-25 06:31:13",
-    "today_gift": 0,
-    "today_users": 0,
-    "avg": 0
+    "timestamp": "2026-12-25 06:40:44",
+    "today_gift": 2398,
+    "today_users": 238,
+    "avg": 10.08
   }
 }
