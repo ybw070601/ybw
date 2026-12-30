@@ -1,65 +1,65 @@
 [
   {
+    "name": "张桂源",
+    "id": "64767448",
+    "today_gift": 5730,
+    "today_users": 338,
+    "avg": 16.95,
+    "total_gift": 21412067,
+    "status": "成功"
+  },
+  {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 3648,
-    "today_users": 395,
-    "avg": 9.24,
-    "total_gift": 31461736,
+    "today_gift": 3651,
+    "today_users": 397,
+    "avg": 9.2,
+    "total_gift": 31461739,
     "status": "成功"
   },
   {
     "name": "陈奕恒",
     "id": "64786973",
-    "today_gift": 7886,
-    "today_users": 515,
-    "avg": 15.31,
-    "total_gift": 24457633,
-    "status": "成功"
-  },
-  {
-    "name": "张桂源",
-    "id": "64767448",
-    "today_gift": 5578,
-    "today_users": 337,
-    "avg": 16.55,
-    "total_gift": 21411915,
-    "status": "成功"
-  },
-  {
-    "name": "王橹杰",
-    "id": "64787018",
-    "today_gift": 76844,
-    "today_users": 2058,
-    "avg": 37.34,
-    "total_gift": 58255337,
+    "today_gift": 7898,
+    "today_users": 520,
+    "avg": 15.19,
+    "total_gift": 24457645,
     "status": "成功"
   },
   {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 5741,
-    "today_users": 405,
-    "avg": 14.18,
-    "total_gift": 19500986,
+    "today_gift": 5870,
+    "today_users": 407,
+    "avg": 14.42,
+    "total_gift": 19501115,
     "status": "成功"
   },
   {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 12083,
-    "today_users": 742,
-    "avg": 16.28,
-    "total_gift": 37590588,
+    "name": "王橹杰",
+    "id": "64787018",
+    "today_gift": 77445,
+    "today_users": 2078,
+    "avg": 37.27,
+    "total_gift": 58255937,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 3838,
-    "today_users": 377,
+    "today_gift": 3869,
+    "today_users": 380,
     "avg": 10.18,
-    "total_gift": 25605290,
+    "total_gift": 25605321,
+    "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 12216,
+    "today_users": 746,
+    "avg": 16.38,
+    "total_gift": 37590721,
     "status": "成功"
   }
 ]
