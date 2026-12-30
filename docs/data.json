@@ -1,65 +1,65 @@
 [
   {
-    "name": "张桂源",
-    "id": "64767448",
-    "today_gift": 748,
-    "today_users": 93,
-    "avg": 8.04,
-    "total_gift": 21417232,
-    "status": "成功"
-  },
-  {
-    "name": "张函瑞",
-    "id": "64761230",
-    "today_gift": 478,
-    "today_users": 70,
-    "avg": 6.83,
-    "total_gift": 31466216,
-    "status": "成功"
-  },
-  {
-    "name": "左奇函",
-    "id": "60705549",
-    "today_gift": 1281,
-    "today_users": 143,
-    "avg": 8.96,
-    "total_gift": 19507930,
-    "status": "成功"
-  },
-  {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 5951,
-    "today_users": 404,
-    "avg": 14.73,
-    "total_gift": 58303055,
+    "today_gift": 5957,
+    "today_users": 405,
+    "avg": 14.71,
+    "total_gift": 58303061,
     "status": "成功"
   },
   {
     "name": "陈奕恒",
     "id": "64786973",
-    "today_gift": 1325,
+    "today_gift": 1326,
     "today_users": 130,
-    "avg": 10.19,
-    "total_gift": 24467252,
+    "avg": 10.2,
+    "total_gift": 24467253,
+    "status": "成功"
+  },
+  {
+    "name": "张函瑞",
+    "id": "64761230",
+    "today_gift": 479,
+    "today_users": 70,
+    "avg": 6.84,
+    "total_gift": 31466217,
+    "status": "成功"
+  },
+  {
+    "name": "张桂源",
+    "id": "64767448",
+    "today_gift": 751,
+    "today_users": 93,
+    "avg": 8.08,
+    "total_gift": 21417235,
+    "status": "成功"
+  },
+  {
+    "name": "左奇函",
+    "id": "60705549",
+    "today_gift": 1285,
+    "today_users": 144,
+    "avg": 8.92,
+    "total_gift": 19507934,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 579,
-    "today_users": 115,
-    "avg": 5.03,
-    "total_gift": 25611817,
+    "today_gift": 601,
+    "today_users": 117,
+    "avg": 5.14,
+    "total_gift": 25611839,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 2197,
-    "today_users": 185,
-    "avg": 11.88,
-    "total_gift": 37605492,
+    "today_gift": 2202,
+    "today_users": 186,
+    "avg": 11.84,
+    "total_gift": 37605497,
     "status": "成功"
   }
 ]
