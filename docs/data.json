@@ -1,65 +1,65 @@
 [
   {
-    "name": "张函瑞",
-    "id": "64761230",
-    "today_gift": 3887,
-    "today_users": 446,
-    "avg": 8.72,
-    "total_gift": 31469625,
-    "status": "成功"
-  },
-  {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 4665,
-    "today_users": 389,
-    "avg": 11.99,
-    "total_gift": 21421149,
+    "today_gift": 4757,
+    "today_users": 397,
+    "avg": 11.98,
+    "total_gift": 21421241,
     "status": "成功"
   },
   {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 7597,
-    "today_users": 482,
-    "avg": 15.76,
-    "total_gift": 19514246,
+    "today_gift": 16654,
+    "today_users": 490,
+    "avg": 33.99,
+    "total_gift": 19523303,
+    "status": "成功"
+  },
+  {
+    "name": "张函瑞",
+    "id": "64761230",
+    "today_gift": 3892,
+    "today_users": 450,
+    "avg": 8.65,
+    "total_gift": 31469630,
     "status": "成功"
   },
   {
     "name": "陈奕恒",
     "id": "64786973",
-    "today_gift": 12637,
-    "today_users": 628,
-    "avg": 20.12,
-    "total_gift": 24478564,
+    "today_gift": 12807,
+    "today_users": 635,
+    "avg": 20.17,
+    "total_gift": 24478734,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 56050,
-    "today_users": 2296,
-    "avg": 24.41,
-    "total_gift": 58353154,
-    "status": "成功"
-  },
-  {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 14024,
-    "today_users": 851,
-    "avg": 16.48,
-    "total_gift": 37617319,
+    "today_gift": 56482,
+    "today_users": 2318,
+    "avg": 24.37,
+    "total_gift": 58353587,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 5460,
-    "today_users": 467,
-    "avg": 11.69,
-    "total_gift": 25616698,
+    "today_gift": 5673,
+    "today_users": 476,
+    "avg": 11.92,
+    "total_gift": 25616911,
+    "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 14273,
+    "today_users": 859,
+    "avg": 16.62,
+    "total_gift": 37617568,
     "status": "成功"
   }
 ]
