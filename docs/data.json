@@ -1,65 +1,65 @@
 [
   {
-    "name": "左奇函",
-    "id": "60705549",
-    "today_gift": 4688,
-    "today_users": 376,
-    "avg": 12.47,
-    "total_gift": 19511337,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 7835,
-    "today_users": 469,
-    "avg": 16.71,
-    "total_gift": 24473762,
-    "status": "成功"
-  },
-  {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 2238,
-    "today_users": 316,
-    "avg": 7.08,
-    "total_gift": 31467976,
+    "today_gift": 2406,
+    "today_users": 324,
+    "avg": 7.43,
+    "total_gift": 31468144,
     "status": "成功"
   },
   {
     "name": "王橹杰",
     "id": "64787018",
-    "today_gift": 36460,
-    "today_users": 1596,
-    "avg": 22.84,
-    "total_gift": 58333564,
+    "today_gift": 36863,
+    "today_users": 1618,
+    "avg": 22.78,
+    "total_gift": 58333967,
     "status": "成功"
   },
   {
     "name": "张桂源",
     "id": "64767448",
-    "today_gift": 2905,
-    "today_users": 296,
-    "avg": 9.81,
-    "total_gift": 21419389,
+    "today_gift": 2918,
+    "today_users": 297,
+    "avg": 9.82,
+    "total_gift": 21419402,
     "status": "成功"
   },
   {
-    "name": "杨博文",
-    "id": "64790097",
-    "today_gift": 9331,
-    "today_users": 668,
-    "avg": 13.97,
-    "total_gift": 37612626,
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 7930,
+    "today_users": 474,
+    "avg": 16.73,
+    "total_gift": 24473857,
+    "status": "成功"
+  },
+  {
+    "name": "左奇函",
+    "id": "60705549",
+    "today_gift": 6009,
+    "today_users": 378,
+    "avg": 15.9,
+    "total_gift": 19512658,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 3405,
-    "today_users": 352,
-    "avg": 9.67,
-    "total_gift": 25614643,
+    "today_gift": 3510,
+    "today_users": 353,
+    "avg": 9.94,
+    "total_gift": 25614748,
+    "status": "成功"
+  },
+  {
+    "name": "杨博文",
+    "id": "64790097",
+    "today_gift": 9455,
+    "today_users": 675,
+    "avg": 14.01,
+    "total_gift": 37612750,
     "status": "成功"
   }
 ]
