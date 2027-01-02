@@ -1,65 +1,65 @@
 [
   {
-    "name": "张桂源",
-    "id": "64767448",
-    "today_gift": 5698,
-    "today_users": 430,
-    "avg": 13.25,
-    "total_gift": 14132,
-    "status": "成功"
-  },
-  {
-    "name": "陈奕恒",
-    "id": "64786973",
-    "today_gift": 11600,
-    "today_users": 690,
-    "avg": 16.81,
-    "total_gift": 28773,
-    "status": "成功"
-  },
-  {
     "name": "左奇函",
     "id": "60705549",
-    "today_gift": 7957,
-    "today_users": 523,
-    "avg": 15.21,
-    "total_gift": 20787,
+    "today_gift": 7986,
+    "today_users": 527,
+    "avg": 15.15,
+    "total_gift": 20816,
     "status": "成功"
   },
   {
-    "name": "王橹杰",
-    "id": "64787018",
-    "today_gift": 99331,
-    "today_users": 3212,
-    "avg": 30.92,
-    "total_gift": 175230,
+    "name": "张桂源",
+    "id": "64767448",
+    "today_gift": 5849,
+    "today_users": 435,
+    "avg": 13.45,
+    "total_gift": 14283,
     "status": "成功"
   },
   {
     "name": "张函瑞",
     "id": "64761230",
-    "today_gift": 3970,
-    "today_users": 469,
-    "avg": 8.46,
-    "total_gift": 10945,
+    "today_gift": 3979,
+    "today_users": 475,
+    "avg": 8.38,
+    "total_gift": 10954,
+    "status": "成功"
+  },
+  {
+    "name": "陈奕恒",
+    "id": "64786973",
+    "today_gift": 12142,
+    "today_users": 698,
+    "avg": 17.4,
+    "total_gift": 29315,
+    "status": "成功"
+  },
+  {
+    "name": "王橹杰",
+    "id": "64787018",
+    "today_gift": 100333,
+    "today_users": 3237,
+    "avg": 31.0,
+    "total_gift": 176232,
     "status": "成功"
   },
   {
     "name": "陈浚铭",
     "id": "64762675",
-    "today_gift": 5803,
-    "today_users": 523,
-    "avg": 11.1,
-    "total_gift": 14838,
+    "today_gift": 5821,
+    "today_users": 526,
+    "avg": 11.07,
+    "total_gift": 14856,
     "status": "成功"
   },
   {
     "name": "杨博文",
     "id": "64790097",
-    "today_gift": 17545,
-    "today_users": 1092,
-    "avg": 16.07,
-    "total_gift": 47228,
+    "today_gift": 17756,
+    "today_users": 1101,
+    "avg": 16.13,
+    "total_gift": 47439,
     "status": "成功"
   }
 ]
